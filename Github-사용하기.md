@@ -2,6 +2,7 @@
 `git init` <br />
 `git add .` <br />
 `git commit -m "메시지 내용"` <br />
+`(git remote add origin https://github.com/jeongmoon417/DesingPattern.git)` <br />
 `git push origin master` <br /><br />
 ### push 애러 (readme 파일이 있을 때 발생)
 To https://github.com/jeongmoon417/ObjectOriented.git <br />
